@@ -1,0 +1,47 @@
+{
+  "classification": "regression_or_incomplete",
+  "compared_count": 3,
+  "comparisons": [
+    {
+      "absolute_error": "2",
+      "absolute_tolerance": "1",
+      "allowed_error": "2",
+      "classification": "pass",
+      "expected": "100",
+      "key": "at_limit",
+      "observed": "102",
+      "relative_tolerance": "1/100"
+    },
+    {
+      "absolute_error": "10001/10000000",
+      "absolute_tolerance": "1/1000",
+      "allowed_error": "1/1000",
+      "classification": "fail",
+      "expected": "0",
+      "key": "near_zero",
+      "observed": "10001/10000000",
+      "relative_tolerance": "1/20"
+    },
+    {
+      "absolute_error": "1/10",
+      "absolute_tolerance": "0",
+      "allowed_error": "1/10",
+      "classification": "pass",
+      "expected": "-10",
+      "key": "negative",
+      "observed": "-101/10",
+      "relative_tolerance": "1/100"
+    }
+  ],
+  "expected_count": 4,
+  "fail_count": 1,
+  "limitation": "Exact declared threshold comparison only; no measurement or tolerance validity claim.",
+  "missing_keys": [
+    "missing"
+  ],
+  "observed_count": 4,
+  "pass_count": 2,
+  "unexpected_keys": [
+    "extra"
+  ]
+}

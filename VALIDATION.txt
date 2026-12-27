@@ -1,0 +1,5 @@
+39/39 actual subprocess CLI regression tests passed, 2.775s in this environment.
+Local official skill-creator quick_validate.py: Skill is valid!
+Synthetic sample exit 1: expected 4, observed 4, compared 3, pass 2, fail 1, missing 1, unexpected 1. Boundary is exact and inclusive; near-zero observation exceeds tolerance.
+Tests cover additive vs max threshold distinction, signed and zero reference values, exact decimals, precision beyond binary floating point, large integer, strict key/status inventory, missing/extra, invalid/negative/boolean/string/nonfinite thresholds, duplicate JSON keys, schema version type, bounds, deterministic ordering, input preservation and exact sample replay.
+No live Codex invocation, actual experimental measurement, physical validation, statistical inference, external contact or publication. Original synthetic fixtures only.

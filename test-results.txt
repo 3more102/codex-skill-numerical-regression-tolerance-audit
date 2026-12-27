@@ -1,0 +1,44 @@
+test_additive_boundary (test_audit.Tests.test_additive_boundary) ... ok
+test_bad_key (test_audit.Tests.test_bad_key) ... ok
+test_beyond_boundary (test_audit.Tests.test_beyond_boundary) ... ok
+test_bool_schema (test_audit.Tests.test_bool_schema) ... ok
+test_bool_tolerance (test_audit.Tests.test_bool_tolerance) ... ok
+test_bool_value (test_audit.Tests.test_bool_value) ... ok
+test_case_sensitive (test_audit.Tests.test_case_sensitive) ... ok
+test_duplicate_expected (test_audit.Tests.test_duplicate_expected) ... ok
+test_duplicate_json_key (test_audit.Tests.test_duplicate_json_key) ... ok
+test_duplicate_observed (test_audit.Tests.test_duplicate_observed) ... ok
+test_empty_expected (test_audit.Tests.test_empty_expected) ... ok
+test_exact (test_audit.Tests.test_exact) ... ok
+test_exact_decimal_boundary (test_audit.Tests.test_exact_decimal_boundary) ... ok
+test_extra (test_audit.Tests.test_extra) ... ok
+test_fail_plus_missing_and_extra (test_audit.Tests.test_fail_plus_missing_and_extra) ... ok
+test_huge_exponent (test_audit.Tests.test_huge_exponent) ... ok
+test_huge_token (test_audit.Tests.test_huge_token) ... ok
+test_infinity (test_audit.Tests.test_infinity) ... ok
+test_input_bound (test_audit.Tests.test_input_bound) ... ok
+test_large_integer_exact (test_audit.Tests.test_large_integer_exact) ... ok
+test_malformed (test_audit.Tests.test_malformed) ... ok
+test_missing (test_audit.Tests.test_missing) ... ok
+test_missing_tolerance (test_audit.Tests.test_missing_tolerance) ... ok
+test_nan (test_audit.Tests.test_nan) ... ok
+test_negative_atol (test_audit.Tests.test_negative_atol) ... ok
+test_negative_observed (test_audit.Tests.test_negative_observed) ... ok
+test_negative_ref (test_audit.Tests.test_negative_ref) ... ok
+test_negative_rtol (test_audit.Tests.test_negative_rtol) ... ok
+test_no_common (test_audit.Tests.test_no_common) ... ok
+test_not_comparable (test_audit.Tests.test_not_comparable) ... ok
+test_order_invariant (test_audit.Tests.test_order_invariant) ... ok
+test_precision_beyond_float (test_audit.Tests.test_precision_beyond_float) ... ok
+test_record_bound (test_audit.Tests.test_record_bound) ... ok
+test_sample (test_audit.Tests.test_sample) ... ok
+test_string_value (test_audit.Tests.test_string_value) ... ok
+test_unknown_field (test_audit.Tests.test_unknown_field) ... ok
+test_unsupported_schema (test_audit.Tests.test_unsupported_schema) ... ok
+test_zero_expected (test_audit.Tests.test_zero_expected) ... ok
+test_zero_expected_relative_only (test_audit.Tests.test_zero_expected_relative_only) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 2.775s
+
+OK
